@@ -21,7 +21,9 @@ python -m reeler.cleanup
 
 | Guide | Description |
 |-------|-------------|
-| [Setup](docs/setup.md) | Full setup guide — Python, Instagram credentials, Cloudflare R2 |
+| [Setup](docs/setup.md) | Quick setup guide — Python, credentials, .env config |
+| [Instagram API Setup](docs/instagram-api-setup.md) | Step-by-step: create Meta app, get access token and user ID |
+| [Cloudflare R2 Setup](docs/cloudflare-r2-setup.md) | Step-by-step: create bucket, enable public access, get API keys |
 | [Upload a Reel](docs/upload-reel.md) | How to upload reels with/without thumbnails and captions |
 | [Clean Up R2](docs/cleanup-r2.md) | Delete old video/thumbnail files from Cloudflare R2 |
 | [CLI Reference](docs/cli-reference.md) | All commands, flags, and examples |
